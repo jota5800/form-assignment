@@ -1,0 +1,77 @@
+@charset "ISO-8859-1";
+
+body {
+	background-color: #f2f2f2;
+	font-family: Georgia, serif;
+}
+
+#wrapper {
+	width: 60%;
+	margin-left: 4%;
+}
+
+div#formcol1 {
+	width: 100%;
+}
+
+fieldset {
+	border: 1px solid #999;
+	padding: 1em;
+	margin-bottom: 1.5em;
+	background: #f8f8f8;
+}
+
+legend {
+	font-weight: bold;
+	padding: 0 .3em;
+}
+
+div#formcol1 ul {
+	padding-left: 0;
+}
+
+div#formcol1 ul li {
+	list-style-type: none;
+	margin-bottom: .4em;
+}
+
+div#formcol1 label {
+	margin-right: .3em;
+	width: 6.3em;
+	display: inline-block;
+	text-align: right;
+	background: #E0E0DD;
+}
+
+div#formcol1 input {
+	margin-left: .5em;
+	text-align: left;
+	background-color: #F4F4F4;
+}
+
+.reqfield {
+	background: #FF9 !important;
+}
+
+#multchoice {
+	clear: left;
+	margin-left: 1%;
+}
+
+#multchoice span {
+	margin-right: 1em;
+}
+
+#multchoice label {
+	margin-left: .2em;
+}
+
+.submit-button {
+	margin: 2em 0;
+}
+
+select:focus, select:active, input:focus, input:active, input:focus + label,
+input:active + label, label[for]:focus, label[for]:active {
+	color: #FFF !important;
+	background-color: #BB3D2F !important;
+}
